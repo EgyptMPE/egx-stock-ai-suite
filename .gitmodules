@@ -1,3 +1,24 @@
 [submodule "eg-stock-prediction"]
 	path = eg-stock-prediction
 	url = https://github.com/m-elgebaly/eg-stock-prediction
+[submodule "CNN-LSTM-AM"]
+	path = CNN-LSTM-AM
+	url = https://github.com/TheQuantScientist/CNN-LSTM-AM
+[submodule "Attention-CLX-stock-prediction"]
+	path = Attention-CLX-stock-prediction
+	url = https://github.com/zshicode/Attention-CLX-stock-prediction
+[submodule "LGBM-Stock-Prediction"]
+	path = LGBM-Stock-Prediction
+	url = https://github.com/singyanchiu/LGBM-Stock-Prediction
+[submodule "Stock-Price-Prediction-LSTM"]
+	path = Stock-Price-Prediction-LSTM
+	url = https://github.com/Abhishek-k-git/Stock-Price-Prediction-LSTM
+[submodule "stock-predictor"]
+	path = stock-predictor
+	url = https://github.com/sankeer28/stock-predictor
+[submodule "cnn-lstm-stock"]
+	path = cnn-lstm-stock
+	url = https://github.com/alexkalinins/cnn-lstm-stock
+[submodule "lstm-stock-price-prediction"]
+	path = lstm-stock-price-prediction
+	url = https://github.com/sinanw/lstm-stock-price-prediction
