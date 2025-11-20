@@ -1,0 +1,3 @@
+[submodule "eg-stock-prediction"]
+	path = eg-stock-prediction
+	url = https://github.com/m-elgebaly/eg-stock-prediction
